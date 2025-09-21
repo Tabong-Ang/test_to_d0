@@ -1,0 +1,10 @@
+{% extends 'my_app/base.html'%}
+
+{% block body %}
+    <form method="POST">
+        {% csrf_token %}
+        <h3>Are you sure you want to delete this task</h3>
+        <button class="btn btn-danger" type="submit">Confirm</button>
+    </form>
+
+{% endblock %}

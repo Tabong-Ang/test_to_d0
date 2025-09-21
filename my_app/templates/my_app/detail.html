@@ -1,0 +1,16 @@
+{% extends 'my_app/base.html'%}
+
+{% block body %}
+
+<div class=" shadow card">
+    <div class="card-body">
+        <h3 class="card-title">{{ task.name }}</h3>
+        <p>{{ task.desc }}</p>
+        <p><strong>{{ task.priority }}</strong></p>
+        <p>{{ task.date }}</p>
+        <a href="{% url 'delete' task.id %}" class="btn btn-danger">Delete Task</a>
+        <a href="{% url 'update' task.id %}" class="btn btn-warning">Update Task</a>
+    </div>
+</div>
+
+{% endblock %}
